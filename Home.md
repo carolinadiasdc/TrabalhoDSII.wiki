@@ -1,2 +1,3 @@
-Welcome to the TrabalhoDSII wiki!
-foi opora
+Ana Carolina Dias da Cunha
+Maria Luiza Carvalho Sperotto
+Stefan Jong Heun Oh 
