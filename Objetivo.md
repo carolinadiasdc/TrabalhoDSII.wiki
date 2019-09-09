@@ -1,3 +1,5 @@
-Gerenciamento e monitoramento de produtos em estoque e seu prazo de validade.
+
 ----------------------------------------------------------------------------------------------------------------
+Gerenciamento e monitoramento de produtos em estoque e seu prazo de validade.
+
 O objetivo é proporcionar ao cliente um controle mais efetivo e prático de quais produtos em sua geladeira e dispensa estão próximos da data de validade (protocolo ANVISA) e, assim, no aplicativo, disparar um alerta com informações especificas.
